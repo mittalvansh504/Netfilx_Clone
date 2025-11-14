@@ -1,0 +1,320 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url('assets/images/net.jpg');
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 80vh;
+    position: relative;
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    opacity: 0.64;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 120px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Helvetica Neue", "Segoe UI", "sans-serif";
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+    position: relative;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: bolder;
+    font-size: 46px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: bolder;
+    font-size: 46px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+
+.hero> :nth-child(4) {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.sepration {
+    height: 5px;
+    background-color: rgb(161, 76, 76);
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: 16px;
+}
+
+.btn {
+    padding: 4px 24px;
+    color: white;
+    background-color: rgba(234, 224, 224, 0.151);
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-red-sm {
+    color: white;
+    background-color: red;
+    padding: 4px 24px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.btn-red {
+    color: white;
+    background-color: red;
+    padding: 8px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+}
+
+.main input {
+    background-color: rgba(23, 23, 23, 0.7);
+    padding: 7px 115px 8px 14px;
+    font-weight: 500;
+    font-size: 12px;
+    color: white;
+    border: 1px solid rgba(243, 231, 231, 0.5);
+    border-radius: 4px;
+}
+
+.main-2 {
+    color: white !important;
+    padding-left: 20vw;
+    padding-top: 30px;
+    font-weight: 700;
+    font-size: 30px;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+
+.block-1 {
+    padding-left: 20vw;
+    padding-top: 20px;
+}
+
+.state {
+    padding: 4px 20px;
+    color: white;
+    background-color: rgba(234, 224, 224, 0.151);
+    border-radius: 4px;
+    border: 2px solid white;
+    gap: 30px;
+}
+
+.main-3 {
+    color: white;
+    padding-left: 20vw;
+    padding-top: 5vw;
+}
+
+.movie-1 {
+    height: 17vw;
+    width: 14vw;
+    cursor: pointer;
+}
+
+.movie-1 .img-1 {
+    height: 17vw;
+    width: 14vw;
+}
+
+.main-4 {
+    color: white !important;
+    padding-left: 20vw;
+    padding-top: 5vw;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.buds {
+    padding-left: 20vw;
+    display: flex;
+    height: 17vw;
+    width: 70vw;
+    gap: 20px;
+    color: white;
+}
+
+@media screen and (max-width:1377px){
+    .buds{
+        flex-wrap: wrap;
+    }
+    
+}
+
+.table-1 {
+    background-color: rgb(39, 30, 52);
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    height: 16vw;
+    width: 14vw;
+    border-radius: 5px solid black;
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.table-1> :nth-child(2) {
+    font-size: 16px;
+    font-weight: 350;
+    text-align: center;
+}
+
+.table-2 {
+    background-color: rgb(39, 30, 52);
+    height: 16vw;
+    width: 14vw;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.table-2> :nth-child(2) {
+    font-size: 16px;
+    font-weight: 350;
+}
+
+.table-3 {
+    background-color: rgb(39, 30, 52);
+    height: 16vw;
+    width: 14vw;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.table-3> :nth-child(2) {
+    font-size: 16px;
+    font-weight: 350;
+}
+
+.table-4 {
+    background-color: rgb(39, 30, 52);
+    height: 16vw;
+    width: 14vw;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+
+.table-4> :nth-child(2) {
+    font-size: 16px;
+    font-weight: 350;
+    text-align: center;
+}
+
+.faq h2 {
+    padding-top: 14px;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    padding-left: 20vw;
+    padding-top: 5px;
+}
+
+.faq-box:hover {
+    background-color: rgb(71, 66, 66);
+}
+
+.faq-box {
+    transition: all 1s ease-out;
+    display: flex;
+    background-color: rgb(52, 47, 47);
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    padding: 24px;
+    justify-content: space-between;
+    max-width: 60vw;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+footer{
+    color: white !important;
+    max-width: 60vw;
+    margin: auto;
+    padding: 4px;
+}
+
+.questions{
+    padding: 34px 0;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+.footer a{
+    color: white !important;
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-seri;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap : 5px
+}
